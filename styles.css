@@ -1,0 +1,237 @@
+.mk-modal {
+  max-width: 640px;
+}
+
+.mk-muted {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  margin-bottom: 12px;
+}
+
+.mk-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.mk-label {
+  font-weight: var(--font-semibold);
+  font-size: var(--font-ui-small);
+}
+
+.mk-select {
+  width: 100%;
+}
+
+.mk-hint {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin-bottom: 12px;
+}
+
+.mk-hidden {
+  display: none;
+}
+
+.mk-pro-banner {
+  background-color: var(--background-secondary);
+  border: 1px solid var(--interactive-accent);
+  border-radius: var(--radius-m);
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  font-size: var(--font-ui-small);
+}
+
+.mk-link {
+  color: var(--text-accent);
+  font-weight: var(--font-semibold);
+  text-decoration: underline;
+}
+
+.mk-link-button {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: var(--radius-s);
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-medium);
+  text-decoration: none;
+}
+
+.mk-link-button:hover {
+  opacity: 0.92;
+  color: var(--text-on-accent);
+}
+
+.mk-dropzone {
+  border: 2px dashed var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background-color: var(--background-secondary);
+  padding: 28px 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mk-dropzone:hover,
+.mk-dropzone-active {
+  border-color: var(--interactive-accent);
+  background-color: var(--background-secondary-alt);
+}
+
+.mk-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mk-dropzone-title {
+  font-weight: var(--font-semibold);
+  color: var(--text-normal);
+  margin-bottom: 4px;
+}
+
+.mk-dropzone-sub {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.mk-status {
+  margin-top: 12px;
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+}
+
+.mk-search-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mk-search-input {
+  flex: 1;
+}
+
+.mk-count {
+  margin-bottom: 8px;
+}
+
+.mk-results {
+  max-height: 420px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mk-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background-color: var(--background-secondary);
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.mk-card:hover {
+  border-color: var(--interactive-accent);
+}
+
+.mk-card-quote {
+  color: var(--text-normal);
+  margin-bottom: 4px;
+  line-height: 1.45;
+}
+
+.mk-card-note {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  margin-bottom: 4px;
+}
+
+.mk-card-meta {
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.mk-empty {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.mk-review-card {
+  border: 1px solid var(--background-modifier-border);
+  border-left: 3px solid var(--interactive-accent);
+  border-radius: var(--radius-m);
+  background-color: var(--background-secondary);
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.mk-review-quote {
+  font-size: var(--font-ui-medium);
+  line-height: 1.55;
+  margin-bottom: 10px;
+  color: var(--text-normal);
+}
+
+.mk-review-tags {
+  margin-top: 8px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-accent);
+}
+
+.mk-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.mk-tag-row {
+  display: flex;
+  gap: 8px;
+}
+
+.mk-tag-input {
+  flex: 1;
+}
+
+.mk-template-input {
+  width: 100%;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+}
+
+.mk-license-status-row {
+  margin-bottom: 12px;
+}
+
+.mk-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-s);
+  font-size: var(--font-ui-smaller);
+  font-weight: var(--font-semibold);
+}
+
+.mk-badge-pro {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.mk-badge-free {
+  background-color: var(--background-secondary);
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.mk-disclaimer {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+  line-height: 1.45;
+}

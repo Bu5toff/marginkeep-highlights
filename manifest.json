@@ -1,0 +1,9 @@
+{
+  "id": "marginkeep-highlights",
+  "name": "MarginKeep",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Import and sync highlights from Kindle, Kobo, Apple Books, PDF, Readwise, Pocket, and Instapaper into local Markdown notes with zero cloud subscriptions.",
+  "author": "MarginKeep",
+  "isDesktopOnly": false
+}

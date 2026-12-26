@@ -1,0 +1,30 @@
+{
+  "name": "marginkeep-highlights",
+  "version": "1.0.0",
+  "description": "Import and sync highlights from Kindle, Kobo, Apple Books, PDF, Readwise, Pocket, and Instapaper into local Markdown notes with zero cloud subscriptions.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc -noEmit -skipLibCheck",
+    "test": "node tests/run-tests.mjs",
+    "audit": "node scripts/audit-compliance.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "highlights",
+    "kindle",
+    "kobo",
+    "apple-books",
+    "pdf",
+    "readwise",
+    "markdown"
+  ],
+  "author": "MarginKeep",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "obsidian": "latest",
+    "typescript": "^5.7.0"
+  }
+}
